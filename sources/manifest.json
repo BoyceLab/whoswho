@@ -1,17 +1,17 @@
 {
  "hgnc": {
   "file": "sources/hgnc/hgnc_complete_set.txt",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
   "version": null,
-  "bytes": 16916967,
-  "sha256": "b3752a7668b90a24ef555495ee1acaee40999622859c2c452354307a73d7790c",
+  "bytes": 16953545,
+  "sha256": "91d0ad20c34f26fb12c8cce3f80a65a6fc694f3a508040b19f6bfa29ae0d889e",
   "sha256_scope": "file bytes"
  },
  "genes4epilepsy": {
   "file": "sources/genes4epilepsy/EpilepsyGenes_v2026-03.tsv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://raw.githubusercontent.com/bahlolab/Genes4Epilepsy/main/EpilepsyGenes_v2026-03.tsv",
   "version": "v2026-03",
@@ -21,52 +21,52 @@
  },
  "clingen": {
   "file": "sources/clingen/clingen_gene_validity.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://search.clinicalgenome.org/kb/gene-validity/download",
   "version": null,
-  "bytes": 1121907,
-  "sha256": "5e0b23f36b17aa0ad83df8a34123b6e55a2e013e5d4434ce9ce9aba49a56f0fc",
+  "bytes": 1127584,
+  "sha256": "465a5ce9a73c5ea2d12de5103b87404ba957e39c18dc105437698d5bbb7421d0",
   "sha256_scope": "file bytes"
  },
  "panelapp_au_epilepsy": {
   "file": "sources/panelapp_au_epilepsy/panelapp_au_epilepsy.json",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "panelapp:202",
   "url": "https://panelapp-aus.org/api/v1/panels/",
-  "version": "2.46",
-  "bytes": 3671280,
-  "sha256": "dad5b5559e2b42ed407a33394c502dc8b0c989c722246cd73c7445c8a519c452",
+  "version": "2.60",
+  "bytes": 3680416,
+  "sha256": "7287ee95d96013094afa40206dfc6fc1a87f1dc78128849e90d9377732365621",
   "sha256_scope": "file bytes"
  },
  "panelapp_au_id": {
   "file": "sources/panelapp_au_id/panelapp_au_id.json",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "panelapp:250",
   "url": "https://panelapp-aus.org/api/v1/panels/",
-  "version": "2.159",
-  "bytes": 7606253,
-  "sha256": "f0dc7c2041c6a327ecf1ee7d3c5ee8b2c04bcc0c886cc02462cb892e6a984715",
+  "version": "2.171",
+  "bytes": 7609440,
+  "sha256": "c2cbd3ae2d9e0f2ea96d5da7c91451c1e77e87a96b857714737327313a1a5073",
   "sha256_scope": "file bytes"
  },
  "panelapp_ge_epilepsy": {
   "file": "sources/panelapp_ge_epilepsy/panelapp_ge_epilepsy.json",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "panelapp:402",
   "url": "https://panelapp.genomicsengland.co.uk/api/v1/panels/",
   "version": "9.84",
-  "bytes": 2680535,
-  "sha256": "f07e284ccdebc30d32adb82a3dc5b8366701c6b183a44c4664434b7f610d8e8f",
+  "bytes": 2680508,
+  "sha256": "51ce66019a84a60c1879b4e3a98031784c157197c90cbe2ea554928ea6dc2a44",
   "sha256_scope": "file bytes"
  },
  "panelapp_ge_id": {
   "file": "sources/panelapp_ge_id/panelapp_ge_id.json",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "panelapp:285",
   "url": "https://panelapp.genomicsengland.co.uk/api/v1/panels/",
-  "version": "11.31",
-  "bytes": 8090438,
-  "sha256": "083d7a6b5303200a49e4c1a86d7ac25f97c664ee79a9fda8e7236a7bbe62ed32",
+  "version": "11.35",
+  "bytes": 8090443,
+  "sha256": "d0d105fd5070e14d05554401c99f923197597ba64970a19ff9dcc73756e0efb4",
   "sha256_scope": "file bytes"
  },
  "simons_searchlight": {
@@ -80,7 +80,7 @@
  },
  "orphadata_genes": {
   "file": "sources/orphadata_genes/en_product6.xml",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://www.orphadata.com/data/xml/en_product6.xml",
   "version": null,
@@ -99,7 +99,7 @@
  },
  "rela_2019": {
   "file": "rela_2019.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": null,
   "version": null,
@@ -109,7 +109,7 @@
  },
  "citizen_registry": {
   "file": "citizen_registry.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://www.citizen.health",
   "version": null,
@@ -119,7 +119,7 @@
  },
  "everycure_rdnp": {
   "file": "everycure_rdnp.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": null,
   "version": null,
@@ -129,7 +129,7 @@
  },
  "fda_pfdd": {
   "file": "fda_pfdd.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/condition-specific-meeting-reports-and-other-information-related-patients-experience",
   "version": null,
@@ -139,7 +139,7 @@
  },
  "registries_2020": {
   "file": "registries_2020.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": null,
   "version": null,
@@ -149,7 +149,7 @@
  },
  "epilepsylive_pag": {
   "file": "epilepsylive_pag.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://boycelab.github.io/EpilepsyLive/pag.html",
   "version": null,
@@ -159,7 +159,7 @@
  },
  "opathy": {
   "file": "opathy.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": null,
   "version": null,
@@ -169,7 +169,7 @@
  },
  "epilepsylive_orgs": {
   "file": "sources/epilepsylive_orgs/epilepsylive_orgs.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://boycelab.github.io/EpilepsyLive/pag.html",
   "version": null,
@@ -179,7 +179,7 @@
  },
  "simons_gene_list": {
   "file": "sources/simons_gene_list/simons_gene_list.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://www.simonssearchlight.org/research/what-we-study/",
   "version": "2024-11",
@@ -189,7 +189,7 @@
  },
  "ren_members": {
   "file": "sources/ren_members/ren_members.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://www.rareepilepsynetwork.org/",
   "version": null,
@@ -199,7 +199,7 @@
  },
  "pubmed_gene_counts": {
   "file": "sources/pubmed_gene_counts/pubmed_gene_counts.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://pubmed.ncbi.nlm.nih.gov/",
   "version": null,
@@ -209,7 +209,7 @@
  },
  "registries": {
   "file": "sources/registries/registries.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": null,
   "version": null,
@@ -219,17 +219,17 @@
  },
  "sysndd": {
   "file": "sources/sysndd/sysndd_export.json",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://sysndd.dbmr.unibe.ch/api/panels/browse?sort=symbol&page_size=10000&filter=any(category,'Definitive','Moderate','Limited','Refuted')",
   "version": null,
   "bytes": 870342,
-  "sha256": "8de3dcf72e298aec5621ee8b1c25be3a2910e124e8714b1ddeefd8e41e96c38d",
+  "sha256": "98ef9b6c31aa20a28f5d74c0d2d5c8613276e7bdd8dd95693650b3beea7af174",
   "sha256_scope": "canonicalised JSON at 'data', keys sorted"
  },
  "sfari": {
   "file": "sources/sfari/SFARI-Gene_genes.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "manual",
   "url": "https://gene.sfari.org/database/human-gene/",
   "version": "2026-07-12 release",
@@ -243,17 +243,17 @@
  },
  "g2p_dd": {
   "file": "sources/g2p_dd/G2P_DD.csv",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "https://www.ebi.ac.uk/gene2phenotype/api/panel/DD/download/",
   "version": null,
-  "bytes": 1920358,
-  "sha256": "5891f50de872af9c8fca97d22da46410ddd39312ae43cf4ce0ad486169b93b77",
+  "bytes": 1921530,
+  "sha256": "e9016bd5fb57586e6b5bdea1a35db82f36bc312f21e047bf029d1bab7a3bd428",
   "sha256_scope": "file bytes"
  },
  "mondo": {
   "file": "sources/mondo/mondo.obo",
-  "fetched": "2026-09-17",
+  "fetched": "2026-10-01",
   "how": "url",
   "url": "http://purl.obolibrary.org/obo/mondo.obo",
   "version": null,
