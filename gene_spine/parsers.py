@@ -182,14 +182,25 @@ def parse_orphadata_genes(source_id: str, cfg: dict, path: Path) -> pd.DataFrame
             gene = assoc.find("Gene")
             if gene is None:
                 continue
-            sym = (gene.findtext("Symbol") or "").strip()
+            # Product 6 changed names and nested HGNC references in December 2026.
+            # Preserve support for older snapshots and never use the gene's
+            # OrphaNumber as the disorder's OrphaCode.
+            sym = (gene.findtext("Smb") or gene.findtext("Symbol") or "").strip()
             hgnc = ""
-            for ref in gene.iter("ExternalReference"):
-                if (ref.findtext("Source") or "") == "HGNC":
-                    hgnc = "HGNC:" + (ref.findtext("Reference") or "").strip()
-            atype = assoc.findtext("DisorderGeneAssociationType/Name") or ""
-            status = assoc.findtext("DisorderGeneAssociationStatus/Name") or ""
+            refs = gene.findall(".//GeneExternalReferenceSourceAssociation")
+            for ref in refs + gene.findall(".//ExternalReference"):
+                source = ref.findtext("ExternalReferenceSource/Source") or ref.findtext("Source")
+                if (source or "").strip().upper() == "HGNC":
+                    value = (ref.findtext("Reference") or "").strip()
+                    match = re.fullmatch(r"(?:HGNC:)?(\d+)", value, re.I)
+                    if match:
+                        hgnc = "HGNC:" + match.group(1)
+                        break
+            atype = assoc.findtext("Type/Name") or assoc.findtext("DisorderGeneAssociationType/Name") or ""
+            status = assoc.findtext("Status/Name") or assoc.findtext("DisorderGeneAssociationStatus/Name") or ""
             rows.append({"sym": sym, "hgnc": hgnc, "ev": status.strip(), "ph": dname,
                          "extra": json.dumps({"orphacode": orpha, "association_type": atype.strip()})})
     df = pd.DataFrame(rows)
+    if df.empty or not (df["sym"].ne("") | df["hgnc"].ne("")).any():
+        raise ValueError("Orphadata product 6 has no readable gene identifiers. Check the XML schema.")
     return _frame(source_id, df["sym"], df["hgnc"], df["ev"], df["ph"], df["extra"])
