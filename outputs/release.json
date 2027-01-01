@@ -1,19 +1,19 @@
 {
- "built": "2026-10-01",
+ "built": "2027-01-01",
  "sources": {
   "hgnc": {
    "file": "sources/hgnc/hgnc_complete_set.txt",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
    "version": null,
-   "bytes": 16953545,
-   "sha256": "91d0ad20c34f26fb12c8cce3f80a65a6fc694f3a508040b19f6bfa29ae0d889e",
+   "bytes": 17077322,
+   "sha256": "fc4222387a3a348f28f535ceb61155ac4924812ce980af51b7a36c9db09a2165",
    "sha256_scope": "file bytes"
   },
   "genes4epilepsy": {
    "file": "sources/genes4epilepsy/EpilepsyGenes_v2026-03.tsv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://raw.githubusercontent.com/bahlolab/Genes4Epilepsy/main/EpilepsyGenes_v2026-03.tsv",
    "version": "v2026-03",
@@ -23,67 +23,67 @@
   },
   "clingen": {
    "file": "sources/clingen/clingen_gene_validity.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://search.clinicalgenome.org/kb/gene-validity/download",
    "version": null,
-   "bytes": 1127584,
-   "sha256": "465a5ce9a73c5ea2d12de5103b87404ba957e39c18dc105437698d5bbb7421d0",
+   "bytes": 1154763,
+   "sha256": "1946dff24a7f1e09e430ac0151deaaaa18fbec32b684b2b3f5bd3fcdf0fe0266",
    "sha256_scope": "file bytes"
   },
   "panelapp_au_epilepsy": {
    "file": "sources/panelapp_au_epilepsy/panelapp_au_epilepsy.json",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "panelapp:202",
    "url": "https://panelapp-aus.org/api/v1/panels/",
-   "version": "2.60",
-   "bytes": 3680416,
-   "sha256": "7287ee95d96013094afa40206dfc6fc1a87f1dc78128849e90d9377732365621",
+   "version": "2.127",
+   "bytes": 3703747,
+   "sha256": "95e18dbf618782d1836753e7bf66d7b5774963af14eb7d594a266544c1dcfe96",
    "sha256_scope": "file bytes"
   },
   "panelapp_au_id": {
    "file": "sources/panelapp_au_id/panelapp_au_id.json",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "panelapp:250",
    "url": "https://panelapp-aus.org/api/v1/panels/",
-   "version": "2.171",
-   "bytes": 7609440,
-   "sha256": "c2cbd3ae2d9e0f2ea96d5da7c91451c1e77e87a96b857714737327313a1a5073",
+   "version": "2.401",
+   "bytes": 7652967,
+   "sha256": "c95aa29519cb7675675de748df797b5a08a71776327f642ab592ee823aed98d7",
    "sha256_scope": "file bytes"
   },
   "panelapp_ge_epilepsy": {
    "file": "sources/panelapp_ge_epilepsy/panelapp_ge_epilepsy.json",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "panelapp:402",
    "url": "https://panelapp.genomicsengland.co.uk/api/v1/panels/",
-   "version": "9.84",
-   "bytes": 2680508,
-   "sha256": "51ce66019a84a60c1879b4e3a98031784c157197c90cbe2ea554928ea6dc2a44",
+   "version": "9.106",
+   "bytes": 2707180,
+   "sha256": "b21da999bdfcfcdbe96881e37522fc7f9ee2cb070f61d44529131c45916a2ad5",
    "sha256_scope": "file bytes"
   },
   "panelapp_ge_id": {
    "file": "sources/panelapp_ge_id/panelapp_ge_id.json",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "panelapp:285",
    "url": "https://panelapp.genomicsengland.co.uk/api/v1/panels/",
-   "version": "11.35",
-   "bytes": 8090443,
-   "sha256": "d0d105fd5070e14d05554401c99f923197597ba64970a19ff9dcc73756e0efb4",
+   "version": "11.116",
+   "bytes": 8143510,
+   "sha256": "81ca6c07a968aa12274e3b43881087e34f7c3f281d9df958f90d362c7a822705",
    "sha256_scope": "file bytes"
   },
   "orphadata_genes": {
    "file": "sources/orphadata_genes/en_product6.xml",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://www.orphadata.com/data/xml/en_product6.xml",
    "version": null,
-   "bytes": 22612034,
-   "sha256": "f1c039f78683beea7ca5b34d1c01c4ec98f80e8ca488eee69770074db1020e39",
+   "bytes": 36284822,
+   "sha256": "0cc79a5415d59757ba15c559be18cb79bb620a3c08ff0f2773dd978eb7cecc87",
    "sha256_scope": "file bytes"
   },
   "citizen_registry": {
    "file": "citizen_registry.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://www.citizen.health",
    "version": null,
@@ -93,7 +93,7 @@
   },
   "everycure_rdnp": {
    "file": "everycure_rdnp.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": null,
    "version": null,
@@ -103,7 +103,7 @@
   },
   "fda_pfdd": {
    "file": "fda_pfdd.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://www.fda.gov/industry/prescription-drug-user-fee-amendments/condition-specific-meeting-reports-and-other-information-related-patients-experience",
    "version": null,
@@ -113,7 +113,7 @@
   },
   "opathy": {
    "file": "opathy.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": null,
    "version": null,
@@ -123,7 +123,7 @@
   },
   "simons_gene_list": {
    "file": "sources/simons_gene_list/simons_gene_list.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://www.simonssearchlight.org/research/what-we-study/",
    "version": "2024-11",
@@ -133,7 +133,7 @@
   },
   "ren_members": {
    "file": "sources/ren_members/ren_members.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://www.rareepilepsynetwork.org/",
    "version": null,
@@ -143,7 +143,7 @@
   },
   "pubmed_gene_counts": {
    "file": "sources/pubmed_gene_counts/pubmed_gene_counts.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://pubmed.ncbi.nlm.nih.gov/",
    "version": null,
@@ -153,17 +153,17 @@
   },
   "sysndd": {
    "file": "sources/sysndd/sysndd_export.json",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://sysndd.dbmr.unibe.ch/api/panels/browse?sort=symbol&page_size=10000&filter=any(category,'Definitive','Moderate','Limited','Refuted')",
    "version": null,
-   "bytes": 870342,
-   "sha256": "98ef9b6c31aa20a28f5d74c0d2d5c8613276e7bdd8dd95693650b3beea7af174",
+   "bytes": 869923,
+   "sha256": "fe5327691a05c882447bcb66c739deaefbbf21fd7ffbe4f1bf707f557f8b2685",
    "sha256_scope": "canonicalised JSON at 'data', keys sorted"
   },
   "sfari": {
    "file": "sources/sfari/SFARI-Gene_genes.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "manual",
    "url": "https://gene.sfari.org/database/human-gene/",
    "version": "2026-07-12 release",
@@ -177,22 +177,22 @@
   },
   "g2p_dd": {
    "file": "sources/g2p_dd/G2P_DD.csv",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "https://www.ebi.ac.uk/gene2phenotype/api/panel/DD/download/",
    "version": null,
-   "bytes": 1921530,
-   "sha256": "e9016bd5fb57586e6b5bdea1a35db82f36bc312f21e047bf029d1bab7a3bd428",
+   "bytes": 2154964,
+   "sha256": "955d1a7a9da4e8c89c21f1bcfb3e7300ad74c5137cf71e9d3418630c5c260b2e",
    "sha256_scope": "file bytes"
   },
   "mondo": {
    "file": "sources/mondo/mondo.obo",
-   "fetched": "2026-10-01",
+   "fetched": "2027-01-01",
    "how": "url",
    "url": "http://purl.obolibrary.org/obo/mondo.obo",
    "version": null,
-   "bytes": 53134854,
-   "sha256": "50c8367f9bd9978321eedf84d4e2e79cb757efbed514c81effb00b9ad2e49994",
+   "bytes": 53435198,
+   "sha256": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
    "sha256_scope": "file bytes"
   }
  },
@@ -211,23 +211,23 @@
   }
  },
  "tier_rule": "Derived columns: evidence tier and phenotype domain.\n\nThese rules are the editorial policy of the spine. They are deliberately\nsimple and stated in the README verbatim, so a tier can be recomputed by\nhand from the per-source columns in the output.\n\nTier (strength of the gene-disease evidence recorded by the sources):\n  T1  An expert panel curation says definitive or strong: ClinGen Definitive or\n      Strong, SysNDD Definitive, or Gene2Phenotype definitive or strong.\n      Also T1 when two or more independent clinical panels rate the gene Green,\n      since agreement across panels is the point, not any single listing.\n  T2  A single PanelApp Green, ClinGen Moderate, SysNDD Moderate, G2P moderate,\n      SFARI 1 or 2, PanelApp Amber, Genes4Epilepsy inclusion, or a Simons\n      Searchlight studied gene.\n  T3  Present on at least one list and none of the above.\n\n  A Refuted or Disputed label is recorded in the `disputed` flag and named in\n  `disputed_note`. It does NOT lower the tier, because a classification applies\n  to one gene-disease relationship: a gene can be definitive for one condition\n  and disputed for another, and collapsing that into one score misstates both.\n\nDomain (what phenotype the evidence speaks to):\n  epilepsy_primary          epilepsy source says the epilepsy is the core phenotype\n  ndd_with_epilepsy         gene appears on both an epilepsy source and an NDD source,\n                            or Wang labels it NDD-with-epilepsy\n  ndd_no_documented_epilepsy gene appears on NDD sources only\n  systemic_with_seizures    Wang systemic category, or Genes4Epilepsy phenotype in its\n                            malformation/metabolic groupings and no NDD source\n  epilepsy_only_unclassified epilepsy sources only, no category text to go on\n",
- "genes_total": 4843,
+ "genes_total": 4859,
  "by_tier": {
-  "T1": 2901,
-  "T3": 1066,
-  "T2": 876
+  "T1": 2922,
+  "T3": 1059,
+  "T2": 878
  },
  "by_domain": {
-  "ndd_no_documented_epilepsy": 3495,
-  "ndd_with_epilepsy": 1305,
-  "epilepsy_only_unclassified": 30,
+  "ndd_no_documented_epilepsy": 3500,
+  "ndd_with_epilepsy": 1315,
+  "epilepsy_only_unclassified": 31,
   "epilepsy_primary": 9,
   "systemic_with_seizures": 4
  },
- "unresolved_symbols": 35,
+ "unresolved_symbols": 24,
  "org_rows": {
   "curated": 0,
   "candidate": 1175
  },
- "genes_without_org": 4517
+ "genes_without_org": 4533
 }

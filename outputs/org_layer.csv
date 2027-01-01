@@ -172,7 +172,7 @@ org_id,org_name,url,hgnc_id,symbol,orphacode,country,org_type,registry_platform,
 ,Cure GM1 Foundation,https://curegm1.org/,,GM1,,United States of America,foundation,,,yes,,,,,,candidate,everycure_rdnp;fda_pfdd,,,EveryCure RDNP list; focus: GM1 gangliosidosis; biobank; founded 2015
 ,"CureCADASIL/CADASIL Association, Inc",https://curecadasil.org,,,,United States of America,foundation,,,yes,,,,,,candidate,editor curation;everycure_rdnp,,,EveryCure RDNP list; focus: Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy; founded 2012
 ,CureSHANK,https://www.cureshank.org/,HGNC:15474,SHANK1,,United States of America,foundation,,,unknown,,,,,,candidate,everycure_rdnp,,,"EveryCure RDNP list; focus: Shankopathies are SHANK protein deficiency-induced synaptic diseases.  The SHANK protein family includes three members:  SHANK1, SHANK2, and SHANK3. Shankopathi; founded 2019"
-,CureSHANK,https://www.cureshank.org/,HGNC:14295,SHANK2,,United States of America,foundation,,,unknown,,,,,,candidate,everycure_rdnp,,,"EveryCure RDNP list; focus: Shankopathies are SHANK protein deficiency-induced synaptic diseases.  The SHANK protein family includes three members:  SHANK1, SHANK2, and SHANK3. Shankopathi; founded 2019"
+,CureSHANK,https://www.cureshank.org/,HGNC:14295,SHANK2,1792172,United States of America,foundation,,,unknown,,,,,,candidate,everycure_rdnp,,,"EveryCure RDNP list; focus: Shankopathies are SHANK protein deficiency-induced synaptic diseases.  The SHANK protein family includes three members:  SHANK1, SHANK2, and SHANK3. Shankopathi; founded 2019"
 ,CureSHANK,https://www.cureshank.org/,HGNC:14294,SHANK3,662169;662172,United States of America,foundation,,,unknown,,,,REN,,candidate,editor curation;everycure_rdnp;fda_pfdd;ren_members,,,"EveryCure RDNP list; focus: Shankopathies are SHANK protein deficiency-induced synaptic diseases.  The SHANK protein family includes three members:  SHANK1, SHANK2, and SHANK3. Shankopathi; founded 2019"
 ,DADA2 Foundation,https://dada2.org/,,DADA2,,United States of America,foundation,,,unknown,,,,,,candidate,everycure_rdnp,,,EveryCure RDNP list; focus: Deficiency of Adenosine Deaminase 2; founded 2016
 ,"Dravet Syndrome Foundation, Inc.",https://www.dravetfoundation.org/,,,,United States of America,foundation,,,yes,,,,,,candidate,everycure_rdnp,,,EveryCure RDNP list; focus: Dravet syndrome; biobank; founded 2009
@@ -712,7 +712,7 @@ org_id,org_name,url,hgnc_id,symbol,orphacode,country,org_type,registry_platform,
 ,DAND Alliance,,HGNC:14677,DEAF1,468620;714385,,foundation,,,,,,,,,candidate,editor curation,,,
 ,DLG4 Foundation,,HGNC:2903,DLG4,528084,,foundation,,,,,,,,,candidate,editor curation,,,DLG4-related synaptopathy (PSD-95 NDD); registry: Simons Searchlight; family registry
 ,DLG4 SHINE Foundation,,HGNC:2903,DLG4,528084,,foundation,,,,,,,,,candidate,editor curation,,,
-,Finding Hope for FRRS1L,https://www.frrs1l.org,HGNC:1362,FRRS1L,88616,,foundation,,https://www.frrs1l.org/register,no,,,,REN,contact@FRRS1L.org,candidate,editor curation;ren_members,,,FRRS1L-related epileptic encephalopathy (DEE37); registry: Academic only
+,Finding Hope for FRRS1L,https://www.frrs1l.org,HGNC:1362,FRRS1L,442835,,foundation,,https://www.frrs1l.org/register,no,,,,REN,contact@FRRS1L.org,candidate,editor curation;ren_members,,,FRRS1L-related epileptic encephalopathy (DEE37); registry: Academic only
 ,Cure GABA-A Variants,https://curegabaa.org/,HGNC:4075,GABRA1,307;33069;64280,,foundation,,No dedicated public patient registry identified in this pass,,,,,,,candidate,editor curation,,,"GABRA1-related epilepsies (Dravet-like, JME, DEE19); registry: Cure GABA-A Variants / Combined Brain biorepository"
 ,GABRA1 Village,,HGNC:4075,GABRA1,307;33069;64280,,foundation,,,,,,,,,candidate,editor curation,,,
 ,Cure GABA-A Variants,https://curegabaa.org/,HGNC:4083,GABRB3,2382;64280,,foundation,,No dedicated public patient registry identified in this pass,,,,,,,candidate,editor curation,,,"GABRB3-related disorders (DEE43, CAE, Lennox-Gastaut); registry: Via Cure GABA-A Variants"
@@ -796,7 +796,7 @@ org_id,org_name,url,hgnc_id,symbol,orphacode,country,org_type,registry_platform,
 ,Sodium Channel Coalition partner,,HGNC:10590,SCN3A,442835;98820,,foundation,,,,,,,,,candidate,editor curation,,,
 ,Sodium Channel Coalition,,HGNC:10590,SCN3A,442835;98820,,foundation,,,,,,,,,candidate,editor curation,,,
 ,Setd1b Family Network,,HGNC:29187,SETD1B,178469;717812,,family group,,,no,,,,,,candidate,editor curation,,,SETD1B-related neurodevelopmental disorder (IDDSELD); registry: Erasmus MC academic cohort; GeneMatcher
-,CDG CARE,https://cdgcare.com/,HGNC:11022,SLC35A2,268973;356961;729224,,foundation,NIH RDCRN,Historical CDG Connect Patient Insights Network (PIN) poster: https://cdgcare.org/wp-content/uploads/2021/02/NIH-2021-RDD-CDG-CARE-Poster.pdf ; Family Resource Network intake: https://cdgcare.org/register-with-cdg-care/,,,,,REN,info@cdgcare.org,candidate,editor curation;ren_members,,,SLC35A2-CDG (X-linked CDG; epileptic encephalopathy); registry: FCDGC NIH RDCRN
+,CDG CARE,https://cdgcare.com/,HGNC:11022,SLC35A2,217377;268973;356961;729224,,foundation,NIH RDCRN,Historical CDG Connect Patient Insights Network (PIN) poster: https://cdgcare.org/wp-content/uploads/2021/02/NIH-2021-RDD-CDG-CARE-Poster.pdf ; Family Resource Network intake: https://cdgcare.org/register-with-cdg-care/,,,,,REN,info@cdgcare.org,candidate,editor curation;ren_members,,,SLC35A2-CDG (X-linked CDG; epileptic encephalopathy); registry: FCDGC NIH RDCRN
 ,SPTAN1 Foundation,,HGNC:11273,SPTAN1,697160,,foundation,Citizen,,no,,,,,,candidate,editor curation,,,SPTAN1-related developmental and epileptic encephalopathy (DEE5); registry: Academic cohorts; Citizen Health partnerships
 ,family network,,HGNC:11273,SPTAN1,697160,,family group,,,,,,,,,candidate,editor curation,,,
 ,SZT2 family network,,HGNC:29040,SZT2,442835,,family group,,,no,,,,,,candidate,editor curation,,,SZT2-related developmental and epileptic encephalopathy (DEE18); registry: Academic cohorts only
@@ -822,7 +822,7 @@ org_id,org_name,url,hgnc_id,symbol,orphacode,country,org_type,registry_platform,
 ,Bainbridge-Ropers Syndrome and ASXL3 Families,,HGNC:29357,ASXL3,352577,,foundation,,,,,,,,,candidate,editor curation,,,
 ,CureDRPLA,,HGNC:3033,ATN1,101,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
 ,v-ATPase Alliance,,HGNC:18305,ATP6AP2,363654;93952,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
-,v-ATPase Alliance,,HGNC:865,ATP6V0A1,528084,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
+,v-ATPase Alliance,,HGNC:865,ATP6V0A1,442835,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
 ,v-ATPase Alliance,,HGNC:855,ATP6V0C,,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
 ,v-ATPase Alliance,,HGNC:854,ATP6V1B2,3473;79499;79500,,foundation,,,,,,,REN,,candidate,editor curation;ren_members,,,
 ,AUTS2 Syndrome- Promoting Research Facebook Group,,HGNC:14262,AUTS2,352490;641372,,family group,,,,,,,,,candidate,editor curation,,,

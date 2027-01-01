@@ -52,6 +52,7 @@ HGNC:226,ADARB1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;
 HGNC:25151,ADAT3,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:245,ADD3,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4512,ADGRG1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:4516,ADGRG2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:13841,ADGRG6,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:20973,ADGRL1,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:17416,ADGRV1,T1,ndd_with_epilepsy,clingen;orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy;panelapp_ge_id
@@ -203,6 +204,8 @@ HGNC:886,ATRX,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes
 HGNC:10555,ATXN2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id;sfari
 HGNC:25416,ATXN7L3,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:890,AUH,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:897,AVPR2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:904,AXIN2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:28596,B3GALNT2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:17978,B3GALT6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:923,B3GAT3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sysndd
@@ -238,7 +241,7 @@ HGNC:1020,BCS1L,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_gen
 HGNC:1041,BFSP2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:1044,BGN,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:35126,BHLHA9,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:11963,BHLHE22,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:11963,BHLHE22,T1,ndd_with_epilepsy,panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:17208,BICD2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4332,BICRA,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:1052,BIN1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
@@ -250,6 +253,7 @@ HGNC:1069,BMP2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:1071,BMP4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:24154,BMPER,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:1077,BMPR1B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:1078,BMPR2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:30988,BNC2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:24415,BOLA3,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:17950,BORCS5,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -262,7 +266,7 @@ HGNC:13575,BRD4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:11551,BRF1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:20473,BRIP1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:14255,BRPF1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:18994,BRSK1,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:18994,BRSK1,T1,ndd_with_epilepsy,g2p_dd;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:11405,BRSK2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:17342,BRWD3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:15832,BSCL2,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -276,6 +280,7 @@ HGNC:29521,C12orf57,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;p
 HGNC:25443,C19orf12,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id
 HGNC:1241,C1QA,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
 HGNC:1243,C1QBP,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;sysndd
+HGNC:1245,C1QC,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
 HGNC:24564,C2CD3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:26799,C2orf69,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:28337,C9orf72,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id;sysndd
@@ -330,7 +335,7 @@ HGNC:1616,CCT3,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;p
 HGNC:1620,CCT6A,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:1630,CD151,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:1736,CDC42,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:1738,CDC42BPB,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:1738,CDC42BPB,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:1739,CDC45,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:1744,CDC6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:1748,CDH1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
@@ -342,6 +347,7 @@ HGNC:1770,CDK10,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au
 HGNC:1733,CDK13,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:8749,CDK16,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:19338,CDK19,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:21420,CDK20,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sysndd
 HGNC:1773,CDK4,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
 HGNC:1774,CDK5,T1,ndd_with_epilepsy,clingen;genes4epilepsy;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
 HGNC:18672,CDK5RAP2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -410,7 +416,7 @@ HGNC:2023,CLCN5,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_g
 HGNC:2025,CLCN7,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2027,CLCNKB,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:8514,CLDN11,T1,ndd_no_documented_epilepsy,clingen;panelapp_ge_id;sysndd
-HGNC:2040,CLDN19,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:2040,CLDN19,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:2047,CLDN5,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:24039,CLMP,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:16999,CLP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -494,7 +500,7 @@ HGNC:18688,CRB2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:30185,CRBN,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:14312,CRIPT,T1,ndd_with_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:16148,CRLS1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;sysndd
-HGNC:15762,CRNKL1,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:15762,CRNKL1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:37276,CRPPA,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:2383,CRX,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:2388,CRYAA,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
@@ -530,24 +536,24 @@ HGNC:2529,CTSD,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_gene
 HGNC:2531,CTSF,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id
 HGNC:2536,CTSK,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:28005,CTU2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
-HGNC:2551,CUL1,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
+HGNC:2551,CUL1,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2555,CUL4B,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:21024,CUL7,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sfari
-HGNC:2557,CUX1,T1,ndd_with_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:2557,CUX1,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:19347,CUX2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:10664,CWC27,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25613,CWF19L1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2873,CYB5R3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2579,CYC1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:2597,CYP1B1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:2602,CYP24A1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
+HGNC:2602,CYP24A1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:20581,CYP26B1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:2605,CYP27A1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:20582,CYP2U1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2652,CYP7B1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
 HGNC:28358,D2HGDH,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:2666,DAG1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:1165,DAGLA,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:1165,DAGLA,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:2673,DAP3,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
 HGNC:25538,DARS2,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2698,DBT,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -566,7 +572,7 @@ HGNC:2731,DDR2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pane
 HGNC:2740,DDX17,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:17347,DDX23,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:13917,DDX39B,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:18674,DDX41,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id
+HGNC:18674,DDX41,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:25360,DDX59,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2747,DDX6,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:13709,DEGS1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -595,9 +601,10 @@ HGNC:2902,DLG3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pane
 HGNC:2908,DLL1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:2909,DLL3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:2910,DLL4,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
+HGNC:18291,DMAP1,T1,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:2928,DMD,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:2932,DMP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:2933,DMPK,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:2933,DMPK,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sfari;sysndd
 HGNC:2938,DMXL2,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:16725,DNAAF11,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:32700,DNAAF19,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
@@ -626,7 +633,7 @@ HGNC:26594,DOK7,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_a
 HGNC:23406,DOLK,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:2993,DONSON,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
 HGNC:21194,DOP1A,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sfari;sysndd
-HGNC:24948,DOT1L,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sfari;sysndd
+HGNC:24948,DOT1L,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:2995,DPAGT1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:9964,DPF2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:3003,DPH1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -641,6 +648,8 @@ HGNC:20637,DPYSL5,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_
 HGNC:24245,DRC1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:29937,DRC2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:4166,DRC4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:3020,DRD1,T1,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
+HGNC:17904,DROSHA,T1,ndd_with_epilepsy,clingen;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:3039,DSCAM,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:21144,DSE,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:3048,DSG1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
@@ -653,14 +662,14 @@ HGNC:3061,DTYMK,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelap
 HGNC:3084,DVL1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:3087,DVL3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sfari;sysndd
 HGNC:21317,DYM,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:2964,DYNC1I2,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:2964,DYNC1I2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2962,DYNC2H1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:21862,DYNC2I1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:28296,DYNC2I2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:24595,DYNC2LI1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:3133,EBP,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:3147,ECEL1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:3151,ECHS1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;sysndd
+HGNC:3151,ECHS1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:3153,ECM1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy
 HGNC:3157,EDA,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:2895,EDAR,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
@@ -692,12 +701,13 @@ HGNC:18683,EIF4A3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_
 HGNC:3300,EIF5A,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:12383,EIPR1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:14198,ELAC2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:3313,ELAVL2,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari
+HGNC:3313,ELAVL2,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:33154,ELFN1,T1,ndd_with_epilepsy,g2p_dd;panelapp_au_epilepsy;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:17233,ELMO2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:3327,ELN,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:14418,ELOVL1,T1,ndd_no_documented_epilepsy,sysndd
 HGNC:14415,ELOVL4,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:5959,ELP1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
 HGNC:18248,ELP2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:28957,EMC1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:27609,EMC10,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -712,7 +722,7 @@ HGNC:3380,EPB41L3,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epileps
 HGNC:11529,EPCAM,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:29331,EPG5,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:3395,EPHB4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
-HGNC:3418,EPRS1,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
+HGNC:3418,EPRS1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;sysndd
 HGNC:3431,ERBB3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:3433,ERCC1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:3434,ERCC2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -864,6 +874,7 @@ HGNC:4079,GABRA5,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au
 HGNC:4081,GABRB1,T1,ndd_with_epilepsy,clingen;genes4epilepsy;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
 HGNC:4084,GABRD,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:4092,GAD1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:4093,GAD2,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:4115,GALC,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:4116,GALE,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4118,GALK1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
@@ -899,7 +910,7 @@ HGNC:29682,GFM2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_a
 HGNC:4263,GHR,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:9126,GIGYF1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:4272,GIT1,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
-HGNC:4274,GJA1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
+HGNC:4274,GJA1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4277,GJA3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:4281,GJA8,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:4283,GJB1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id
@@ -962,9 +973,9 @@ HGNC:4576,GRID2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au
 HGNC:18708,GRIP1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id;sfari
 HGNC:4593,GRM1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4598,GRM6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:4599,GRM7,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:4599,GRM7,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:4617,GSK3B,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
-HGNC:4622,GSPT2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:4622,GSPT2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:4624,GSS,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:24959,GSX2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4651,GTF2E2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1050,7 +1061,7 @@ HGNC:5261,HSPD1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panel
 HGNC:5273,HSPG2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:14348,HTRA2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:4851,HTT,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:30892,HUWE1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:30892,HUWE1,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:5320,HYAL1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:5321,HYAL2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:24587,HYCC1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1061,7 +1072,7 @@ HGNC:27302,IBA57,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;pan
 HGNC:5383,IDH2,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:5389,IDS,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:5391,IDUA,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:18550,IER3IP1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:18550,IER3IP1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:18873,IFIH1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:16644,IFITM5,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:5433,IFNAR2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
@@ -1203,7 +1214,7 @@ HGNC:24912,LARP7,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_a
 HGNC:17095,LARS2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25726,LAS1L,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:6518,LBR,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
-HGNC:6532,LDB1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:6532,LDB1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:15710,LDB3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:6547,LDLR,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:28887,LEMD3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sfari
@@ -1244,11 +1255,11 @@ HGNC:24783,LRIT3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:6694,LRP2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:6696,LRP4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:6697,LRP5,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
-HGNC:6698,LRP6,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
+HGNC:6698,LRP6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:6701,LRPAP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:15714,LRPPRC,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25430,LRRC56,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
-HGNC:18531,LRRC7,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:18531,LRRC7,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:18618,LRRK2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
 HGNC:20472,LSM1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:6708,LSS,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1292,6 +1303,7 @@ HGNC:6901,MASP1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:6903,MAT1A,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:6909,MATN3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:6912,MATR3,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
+HGNC:29140,MAU2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sysndd
 HGNC:6913,MAX,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
 HGNC:15505,MBOAT7,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:15455,MBTPS2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1309,7 +1321,7 @@ HGNC:3498,MECOM,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;sys
 HGNC:19691,MECR,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:32687,MED11,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:16050,MED12L,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:17556,MED16,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:17556,MED16,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2375,MED17,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:28845,MED25,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2377,MED27,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1321,7 +1333,7 @@ HGNC:13520,MESD,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:29659,MESP2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:7029,MET,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari
 HGNC:26988,METTL23,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:25006,METTL5,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:25006,METTL5,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:24858,MFF,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:16877,MFN2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;sysndd
 HGNC:18121,MFRP,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sfari;sysndd
@@ -1492,7 +1504,7 @@ HGNC:34410,NEURL4,T1,ndd_no_documented_epilepsy,sysndd
 HGNC:7763,NEUROD2,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:7764,NEUROG1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:29866,NFASC,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:7782,NFE2L2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
+HGNC:7782,NFE2L2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:7784,NFIA,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:7785,NFIB,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:16287,NFU1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1507,7 +1519,7 @@ HGNC:951,NKX3-2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge
 HGNC:19321,NKX6-2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:14289,NLGN3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:14287,NLGN4X,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:16400,NLRP3,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
+HGNC:16400,NLRP3,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:17877,NMNAT1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:7865,NODAL,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:7866,NOG,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
@@ -1527,6 +1539,7 @@ HGNC:7944,NPR2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_
 HGNC:7945,NPR3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:24969,NPRL2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;sysndd
 HGNC:14124,NPRL3,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
+HGNC:17867,NPTN,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:7976,NR2F2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:7979,NR3C2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari;sysndd
 HGNC:7983,NR5A1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
@@ -1568,7 +1581,6 @@ HGNC:8127,OGT,T1,ndd_with_epilepsy,clingen;g2p_dd;panelapp_au_epilepsy;panelapp_
 HGNC:28833,OLA1,T1,ndd_with_epilepsy,panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8138,ONECUT1,T1,ndd_no_documented_epilepsy,g2p_dd
 HGNC:8140,OPA1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
-HGNC:8142,OPA3,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8487,ORC1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8490,ORC4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:17151,ORC6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
@@ -1581,7 +1593,7 @@ HGNC:20718,OTUD7A,T1,ndd_with_epilepsy,clingen;g2p_dd;panelapp_au_epilepsy;panel
 HGNC:25118,OTULIN,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sfari
 HGNC:8522,OTX2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8527,OXCT1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:15822,OXR1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:15822,OXR1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:19316,P3H1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:8548,P4HB,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:28858,P4HTM,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1608,7 +1620,7 @@ HGNC:8632,PBX1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pane
 HGNC:8636,PC,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:34383,PCARE,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:8646,PCBD1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
-HGNC:8647,PCBP1,T1,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
+HGNC:8647,PCBP1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8653,PCCA,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:8654,PCCB,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:8657,PCDH12,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1644,7 +1656,7 @@ HGNC:9717,PEX2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_gene
 HGNC:8858,PEX3,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:9719,PEX5,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8860,PEX7,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
-HGNC:25712,PGAP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:25712,PGAP1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:17893,PGAP2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:23719,PGAP3,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:19405,PGBD5,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id
@@ -1673,7 +1685,7 @@ HGNC:8959,PIGB,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_ep
 HGNC:8960,PIGC,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:25985,PIGG,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8964,PIGH,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
-HGNC:8965,PIGK,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:8965,PIGK,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8966,PIGL,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:18858,PIGM,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
 HGNC:23215,PIGO,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1688,6 +1700,7 @@ HGNC:28213,PIGY,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:8975,PIK3CA,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:8979,PIK3R1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8980,PIK3R2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:23785,PIKFYVE,T1,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:14581,PINK1,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:8996,PIP5K1C,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:8999,PISD,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1714,7 +1727,7 @@ HGNC:9080,PLN,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:9081,PLOD1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:9082,PLOD2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:9086,PLP1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:9457,PLPBP,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:9457,PLPBP,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:9091,PLS3,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:9099,PLXNA1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:9101,PLXNA3,T1,ndd_no_documented_epilepsy,sfari;sysndd
@@ -1782,7 +1795,7 @@ HGNC:9360,PRF1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au
 HGNC:20340,PRICKLE2,T1,ndd_with_epilepsy,clingen;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:9369,PRIM1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:9380,PRKACA,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;sysndd
-HGNC:9381,PRKACB,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:9381,PRKACB,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:9388,PRKAR1A,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:9390,PRKAR1B,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:9402,PRKCG,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
@@ -1814,7 +1827,7 @@ HGNC:9549,PSMC3,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_
 HGNC:9552,PSMC5,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:9556,PSMD11,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sfari;sysndd
 HGNC:9557,PSMD12,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:9571,PSMF1,T1,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
+HGNC:9571,PSMF1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:9577,PSPH,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:9583,PTBP1,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:24717,PTCD3,T1,ndd_with_epilepsy,clingen;panelapp_au_id;panelapp_ge_epilepsy;sysndd
@@ -1833,7 +1846,7 @@ HGNC:9666,PTPRC,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:24265,PTRH2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:33782,PTRHD1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:9689,PTS,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
-HGNC:17042,PUF60,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:17042,PUF60,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:14957,PUM1,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:15508,PUS1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25461,PUS3,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1866,6 +1879,7 @@ HGNC:9859,RAP1GDS1,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;s
 HGNC:16854,RAPGEF2,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;sfari;sysndd
 HGNC:9863,RAPSN,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:9865,RARB,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:9871,RASA1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:18662,RAX,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:9888,RBBP5,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:9891,RBBP8,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1928,7 +1942,7 @@ HGNC:10257,ROR2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au
 HGNC:10258,RORA,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:10294,RPE65,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:10295,RPGR,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
-HGNC:13436,RPGRIP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
+HGNC:13436,RPGRIP1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:29168,RPGRIP1L,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:17056,RPH3A,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;sfari;sysndd
 HGNC:10297,RPIA,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -1968,7 +1982,7 @@ HGNC:1348,SAMD9,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:1349,SAMD9L,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:15925,SAMHD1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:17697,SARS2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:16860,SART3,T1,ndd_with_epilepsy,g2p_dd;panelapp_au_epilepsy;panelapp_au_id;sysndd
+HGNC:16860,SART3,T1,ndd_with_epilepsy,g2p_dd;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25403,SASS6,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sysndd
 HGNC:10541,SATB1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:19440,SBDS,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -1987,12 +2001,13 @@ HGNC:10604,SCO2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_gen
 HGNC:10606,SCP2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari;sysndd
 HGNC:13655,SCUBE3,T1,ndd_no_documented_epilepsy,g2p_dd;sysndd
 HGNC:14372,SCYL1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
-HGNC:19286,SCYL2,T1,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;sysndd
+HGNC:19286,SCYL2,T1,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:10671,SDCCAG8,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:10680,SDHA,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:33867,SDHAF1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:10681,SDHB,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:10683,SDHD,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
+HGNC:29006,SEC16A,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:10702,SEC23B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:10706,SEC24D,T1,ndd_with_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_epilepsy;sysndd
 HGNC:17052,SEC31A,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -2021,6 +2036,7 @@ HGNC:10817,SGPL1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_
 HGNC:10818,SGSH,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:25228,SGSM3,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:29605,SH2B3,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
+HGNC:10825,SH3BP2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:29242,SH3PXD2B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:29427,SH3TC2,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:10848,SHH,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -2055,6 +2071,7 @@ HGNC:16266,SLC19A3,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_
 HGNC:10940,SLC1A2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:10941,SLC1A3,T1,ndd_with_epilepsy,clingen;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id
 HGNC:10942,SLC1A4,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:10947,SLC20A2,T1,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id
 HGNC:10969,SLC22A5,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:10978,SLC24A4,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:10979,SLC25A1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -2093,14 +2110,14 @@ HGNC:20862,SLC39A8,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_
 HGNC:18798,SLC44A1,T1,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:17939,SLC45A1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:30521,SLC46A1,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:11027,SLC4A1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:11027,SLC4A1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:13811,SLC4A10,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:16438,SLC4A11,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:11030,SLC4A4,T1,ndd_with_epilepsy,g2p_dd;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:30224,SLC52A2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:16187,SLC52A3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:11040,SLC5A5,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:11041,SLC5A6,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:11041,SLC5A6,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:14025,SLC5A7,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:31399,SLC6A17,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:27960,SLC6A19,T1,ndd_with_epilepsy,clingen;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
@@ -2141,7 +2158,7 @@ HGNC:32952,SNORD118,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;p
 HGNC:11153,SNRPB,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:11161,SNRPE,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sysndd
 HGNC:14245,SNUPN,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;sysndd
-HGNC:16696,SNW1,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:16696,SNW1,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:14977,SNX14,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:20073,SNX27,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:11179,SOD1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -2181,6 +2198,7 @@ HGNC:11402,SRPK3,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sys
 HGNC:16639,SRRM2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:29389,SRRM4,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:10780,SRSF1,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:10785,SRSF3,T1,ndd_with_epilepsy,panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:11311,SRY,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:21998,SSPOP,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:11326,SSR4,T1,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -2259,7 +2277,7 @@ HGNC:11604,TBX5,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pan
 HGNC:11609,TBXAS1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:11616,TCEAL1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:11623,TCF12,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sfari;sysndd
-HGNC:11631,TCF20,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:11631,TCF20,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:11641,TCF7L2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:11653,TCN2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:11654,TCOF1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
@@ -2310,10 +2328,10 @@ HGNC:22407,TMEM106B,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata
 HGNC:28128,TMEM107,T1,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:30883,TMEM126B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:30414,TMEM147,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:28483,TMEM161B,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sysndd
+HGNC:28483,TMEM161B,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:25380,TMEM163,T1,ndd_with_epilepsy,clingen;g2p_dd;panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:30760,TMEM165,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:28330,TMEM167A,T1,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;sysndd
+HGNC:28330,TMEM167A,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;sysndd
 HGNC:1310,TMEM184B,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:25018,TMEM216,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:27344,TMEM218,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sysndd
@@ -2322,15 +2340,15 @@ HGNC:37234,TMEM231,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelap
 HGNC:14432,TMEM237,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25186,TMEM240,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:20185,TMEM260,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:29118,TMEM63A,T1,ndd_no_documented_epilepsy,g2p_dd;sysndd
-HGNC:17735,TMEM63B,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:29118,TMEM63A,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;sysndd
+HGNC:17735,TMEM63B,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:23787,TMEM63C,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:28396,TMEM67,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:26050,TMEM70,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:28983,TMEM94,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:16517,TMPRSS6,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
 HGNC:26899,TMTC3,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:30739,TMX2,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:30739,TMX2,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:18153,TNFRSF13B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:30765,TNIK,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:11950,TNNT3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
@@ -2343,7 +2361,7 @@ HGNC:19959,TOGARAM1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelap
 HGNC:7801,TONSL,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:11992,TOP3A,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:21653,TOPORS,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
-HGNC:29456,TOR1AIP1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
+HGNC:29456,TOR1AIP1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;sysndd
 HGNC:11998,TP53,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:16197,TP53RK,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
 HGNC:15979,TP63,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
@@ -2433,7 +2451,7 @@ HGNC:25009,UBE2T,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:13478,UBE3B,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:12499,UBE4A,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:16808,UBR1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:16806,UBR5,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
+HGNC:16806,UBR5,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:20344,UBR7,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:12511,UBTF,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:12513,UCHL1,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
@@ -2486,7 +2504,7 @@ HGNC:1172,VPS51,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelap
 HGNC:25608,VPS53,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:12718,VRK1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:1975,VSX2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
-HGNC:23293,WAPL,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:23293,WAPL,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:12732,WASF1,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:29174,WASHC4,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:28984,WASHC5,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -2500,7 +2518,7 @@ HGNC:21208,WDR26,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_ge
 HGNC:29250,WDR35,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
 HGNC:31406,WDR37,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:12756,WDR4,T1,ndd_with_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
-HGNC:30512,WDR44,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
+HGNC:30512,WDR44,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:25072,WDR45B,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:29141,WDR47,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:12757,WDR5,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -2508,6 +2526,7 @@ HGNC:24502,WDR62,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_ge
 HGNC:25928,WDR73,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:26600,WDR81,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:30203,WDR83OS,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:24997,WDR91,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:12762,WFS1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:32225,WIPI2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:30238,WLS,T1,ndd_no_documented_epilepsy,sysndd
@@ -2529,16 +2548,16 @@ HGNC:28052,XPNPEP3,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;
 HGNC:12825,XPO1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sfari;sysndd
 HGNC:12831,XRCC4,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:15516,XYLT1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:15517,XYLT2,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
+HGNC:15517,XYLT2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;sysndd
 HGNC:16262,YAP1,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:24249,YARS2,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
-HGNC:30511,YIF1B,T1,ndd_with_epilepsy,clingen;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:30511,YIF1B,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:24877,YIPF5,T1,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy;panelapp_ge_id
 HGNC:28905,YRDC,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
-HGNC:12855,YWHAZ,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:12855,YWHAZ,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:12856,YY1,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:30935,YY1AP1,T1,ndd_no_documented_epilepsy,orphadata_genes;sysndd
-HGNC:16740,ZBTB11,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:16740,ZBTB11,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:13030,ZBTB18,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:13503,ZBTB20,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:21143,ZBTB24,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -2563,6 +2582,7 @@ HGNC:12989,ZMYM2,T1,ndd_with_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au
 HGNC:13054,ZMYM3,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:19412,ZMYND10,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:16966,ZMYND11,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:20997,ZMYND15,T1,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
 HGNC:9397,ZMYND8,T1,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:12927,ZNF142,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:12933,ZNF148,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
@@ -2571,7 +2591,7 @@ HGNC:15807,ZNF335,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;pan
 HGNC:19904,ZNF407,T1,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:21684,ZNF462,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:29415,ZNF526,T1,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:29025,ZNF536,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sfari
+HGNC:29025,ZNF536,T1,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sfari;sysndd
 HGNC:24750,ZNF699,T1,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:13128,ZNF711,T1,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:38705,ZNF865,T1,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -2610,6 +2630,8 @@ HGNC:347,AHNAK,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:376,AKAP6,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:379,AKAP9,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:395,ALAD,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:23162,ALG10,T2,ndd_with_epilepsy,clingen;panelapp_au_epilepsy;sysndd
+HGNC:19071,ALYREF,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:17811,AMOTL1,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:468,AMPD1,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:17380,ANAPC7,T2,ndd_no_documented_epilepsy,panelapp_au_id
@@ -2625,6 +2647,7 @@ HGNC:674,ARHGAP4,T2,epilepsy_primary,genes4epilepsy
 HGNC:675,ARHGAP5,T2,ndd_no_documented_epilepsy,sfari
 HGNC:14103,ARHGEF10,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:25516,ARHGEF40,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:17362,ARID5B,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:26798,ARL14EP,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sysndd
 HGNC:16876,ARNT2,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;sfari
 HGNC:2721,ASAP2,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari
@@ -2659,7 +2682,7 @@ HGNC:17307,BTAF1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:1144,BTRC,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:1148,BUB1,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:34489,C15orf62,T2,ndd_no_documented_epilepsy,sfari
-HGNC:1324,C4B,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
+HGNC:1324,C4B,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:1380,CA6,T2,ndd_no_documented_epilepsy,sfari
 HGNC:29314,CACHD1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:1397,CACNA1S,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_ge_id
@@ -2677,10 +2700,11 @@ HGNC:1490,CAPZA2,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_id;panelapp_ge_
 HGNC:20879,CASKIN1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:26002,CASZ1,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari;sysndd
 HGNC:1516,CAT,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
+HGNC:1543,CBLN1,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:1551,CBX1,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sfari;sysndd
 HGNC:14153,CCDC78,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:24855,CCDC91,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
-HGNC:1568,CCIN,T2,ndd_no_documented_epilepsy,sfari
+HGNC:1568,CCIN,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:1592,CCNG1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:1596,CCNK,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:29349,CCSER1,T2,ndd_no_documented_epilepsy,sfari
@@ -2695,7 +2719,6 @@ HGNC:1753,CDH13,T2,ndd_no_documented_epilepsy,sfari
 HGNC:13251,CDH22,T2,ndd_no_documented_epilepsy,sfari
 HGNC:1767,CDH8,T2,ndd_no_documented_epilepsy,sfari
 HGNC:1768,CDH9,T2,ndd_no_documented_epilepsy,sfari
-HGNC:21420,CDK20,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id
 HGNC:1777,CDK6,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;sysndd
 HGNC:1782,CDKL2,T2,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_id;sysndd
 HGNC:1795,CDO1,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
@@ -2737,7 +2760,7 @@ HGNC:2333,CPZ,T2,ndd_no_documented_epilepsy,sfari
 HGNC:2365,CRMP1,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:19290,CSMD2,T2,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sfari;sysndd
 HGNC:19291,CSMD3,T2,ndd_with_epilepsy,panelapp_au_epilepsy;sfari;sysndd
-HGNC:2451,CSNK1A1,T2,epilepsy_only_unclassified,panelapp_au_epilepsy
+HGNC:2451,CSNK1A1,T2,epilepsy_only_unclassified,orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy
 HGNC:2453,CSNK1E,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;sfari;sysndd
 HGNC:2484,CSTF2,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:2511,CTNNA3,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
@@ -2756,7 +2779,7 @@ HGNC:2734,DDX1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:20083,DDX53,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_ge_id;sfari;sysndd
 HGNC:2769,DENR,T2,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;sfari
 HGNC:16888,DHRS9,T2,epilepsy_only_unclassified,panelapp_au_epilepsy
-HGNC:2739,DHX16,T2,ndd_with_epilepsy,g2p_dd;genes4epilepsy;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
+HGNC:2739,DHX16,T2,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
 HGNC:16717,DHX32,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id
 HGNC:14410,DHX36,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:17217,DIP2A,T2,ndd_no_documented_epilepsy,sfari;sysndd
@@ -2766,13 +2789,13 @@ HGNC:19711,DISP1,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;pa
 HGNC:23695,DIXDC1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:2900,DLG1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sfari
 HGNC:2901,DLG2,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:2904,DLG5,T2,ndd_no_documented_epilepsy,g2p_dd;sysndd
 HGNC:2905,DLGAP1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
 HGNC:2906,DLGAP2,T2,ndd_no_documented_epilepsy,clingen;panelapp_au_id;panelapp_ge_id;sfari
 HGNC:30368,DLGAP3,T2,ndd_no_documented_epilepsy,sfari
 HGNC:2915,DLX2,T2,ndd_no_documented_epilepsy,sfari
 HGNC:2916,DLX3,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari;sysndd
 HGNC:2919,DLX6,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari;sysndd
-HGNC:18291,DMAP1,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:13908,DMRTA2,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_id
 HGNC:2936,DMWD,T2,ndd_no_documented_epilepsy,sfari
 HGNC:2939,DNA2,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_ge_id;sysndd
@@ -2791,11 +2814,9 @@ HGNC:3008,DPP3,T2,ndd_no_documented_epilepsy,sfari
 HGNC:3009,DPP4,T2,ndd_no_documented_epilepsy,sfari
 HGNC:3014,DPYSL2,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:3015,DPYSL3,T2,ndd_no_documented_epilepsy,sfari;sysndd
-HGNC:3020,DRD1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
 HGNC:3023,DRD2,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sfari
 HGNC:3024,DRD3,T2,ndd_no_documented_epilepsy,sfari
-HGNC:3029,DRG1,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
-HGNC:17904,DROSHA,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
+HGNC:3029,DRG1,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:16236,DUSP15,T2,ndd_no_documented_epilepsy,sfari
 HGNC:23460,DYDC1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:23468,DYDC2,T2,ndd_no_documented_epilepsy,sfari
@@ -2810,10 +2831,9 @@ HGNC:3271,EIF3A,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
 HGNC:3274,EIF3G,T2,ndd_no_documented_epilepsy,sfari
 HGNC:3272,EIF3I,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:24656,EIF3K,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
-HGNC:3287,EIF4E,T2,ndd_no_documented_epilepsy,sfari
+HGNC:3287,EIF4E,T2,ndd_no_documented_epilepsy,clingen;sfari
 HGNC:3314,ELAVL3,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:14416,ELOVL2,T2,ndd_no_documented_epilepsy,sfari
-HGNC:5959,ELP1,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
 HGNC:1171,ELP4,T2,ndd_no_documented_epilepsy,clingen;sfari;sysndd
 HGNC:18071,EMSY,T2,ndd_no_documented_epilepsy,sfari
 HGNC:3343,EN2,T2,ndd_no_documented_epilepsy,clingen;panelapp_au_id;panelapp_ge_id;sfari
@@ -2881,7 +2901,7 @@ HGNC:4397,GNB1L,T2,ndd_no_documented_epilepsy,sfari
 HGNC:25973,GON4L,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4456,GPD2,T2,ndd_no_documented_epilepsy,sfari
 HGNC:30677,GPKOW,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
-HGNC:25513,GPN2,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id
+HGNC:25513,GPN2,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:4494,GPR37,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:4536,GPR85,T2,ndd_no_documented_epilepsy,sfari
 HGNC:4553,GPX1,T2,ndd_no_documented_epilepsy,sfari
@@ -2908,7 +2928,7 @@ HGNC:4853,HDAC2,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:4857,HDLBP,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:29273,HEATR5B,T2,ndd_with_epilepsy,g2p_dd;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:4916,HIRA,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:13561,HIVEP3,T2,ndd_no_documented_epilepsy,sfari;sysndd
+HGNC:13561,HIVEP3,T2,ndd_with_epilepsy,panelapp_au_epilepsy;sfari;sysndd
 HGNC:4931,HLA-A,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:4932,HLA-B,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:4940,HLA-DPB1,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
@@ -2936,8 +2956,7 @@ HGNC:6037,ILF2,T2,ndd_no_documented_epilepsy,panelapp_ge_id;sfari;sysndd
 HGNC:14598,IMMP2L,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
 HGNC:6071,INPP1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:20174,INTS13,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
-HGNC:26048,INTS8,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:6108,IPP,T2,ndd_no_documented_epilepsy,sysndd
+HGNC:26048,INTS8,T2,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:20669,IQGAP3,T2,ndd_no_documented_epilepsy,sfari
 HGNC:29193,IQSEC3,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:21728,IRF2BP1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
@@ -2949,7 +2968,7 @@ HGNC:26460,JAKMIP1,T2,ndd_with_epilepsy,panelapp_au_epilepsy;panelapp_au_id;pane
 HGNC:12313,JMJD1C,T2,ndd_with_epilepsy,g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:14201,JPH1,T2,ndd_no_documented_epilepsy,g2p_dd
 HGNC:14203,JPH3,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:19309,KANK1,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
+HGNC:19309,KANK1,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:8638,KAT2B,T2,ndd_no_documented_epilepsy,sfari
 HGNC:28361,KATNAL1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:25387,KATNAL2,T2,ndd_no_documented_epilepsy,clingen;panelapp_au_id;panelapp_ge_id;sfari;sysndd
@@ -2974,6 +2993,7 @@ HGNC:23204,KIRREL3,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;
 HGNC:16857,KLF16,T2,ndd_no_documented_epilepsy,sfari
 HGNC:22931,KLHL13,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:25947,KLHL24,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
+HGNC:6108,KLHL27,T2,ndd_no_documented_epilepsy,sysndd
 HGNC:5176,KRR1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:30840,KRT26,T2,ndd_no_documented_epilepsy,sfari
 HGNC:28929,KRT74,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
@@ -3011,7 +3031,6 @@ HGNC:6877,MAPK3,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:43738,MAPT-AS1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:30550,MARCHF6,T2,epilepsy_primary,genes4epilepsy;orphadata_genes
 HGNC:6896,MARK1,T2,ndd_no_documented_epilepsy,sfari
-HGNC:29140,MAU2,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:6916,MBD1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:6918,MBD3,T2,ndd_no_documented_epilepsy,sfari
 HGNC:6919,MBD4,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
@@ -3050,7 +3069,7 @@ HGNC:7477,MT-TC,T2,epilepsy_only_unclassified,clingen;panelapp_au_epilepsy
 HGNC:7486,MT-TG,T2,epilepsy_only_unclassified,clingen;panelapp_au_epilepsy
 HGNC:7499,MT-TT,T2,epilepsy_only_unclassified,clingen;orphadata_genes;panelapp_au_epilepsy
 HGNC:24258,MTERF3,T2,ndd_no_documented_epilepsy,panelapp_au_id
-HGNC:7428,MTF1,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sfari;sysndd
+HGNC:7428,MTF1,T2,ndd_no_documented_epilepsy,panelapp_ge_id;sfari;sysndd
 HGNC:29601,MTNAP1,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id
 HGNC:7510,MUC12,T2,ndd_no_documented_epilepsy,sfari
 HGNC:7514,MUC4,T2,ndd_no_documented_epilepsy,sfari
@@ -3083,18 +3102,17 @@ HGNC:29163,NINL,T2,ndd_no_documented_epilepsy,sfari
 HGNC:17043,NIPA1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sfari
 HGNC:17044,NIPA2,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:14291,NLGN1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
-HGNC:14290,NLGN2,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
+HGNC:14290,NLGN2,T2,ndd_no_documented_epilepsy,clingen;panelapp_au_id;sfari;sysndd
 HGNC:15529,NLGN4Y,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:14378,NOP10,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:7895,NPAS2,T2,ndd_no_documented_epilepsy,sfari
-HGNC:17867,NPTN,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sfari
 HGNC:7962,NR1D1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:8005,NRP2,T2,ndd_no_documented_epilepsy,sfari
 HGNC:8009,NRXN2,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:8010,NRXN3,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sfari;sysndd
+HGNC:8010,NRXN3,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;panelapp_ge_id;sfari;sysndd
 HGNC:7677,NSMCE3,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;sfari;sysndd
 HGNC:26208,NSUN3,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
-HGNC:23529,NSUN6,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
+HGNC:23529,NSUN6,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:23319,NTNG1,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
 HGNC:8033,NTRK3,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:14311,NUAK1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
@@ -3103,9 +3121,10 @@ HGNC:30535,NUDCD2,T2,ndd_no_documented_epilepsy,g2p_dd;sfari
 HGNC:8063,NUP155,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:17359,NUP54,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:8734,NUP85,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:18538,NUSAP1,T2,ndd_no_documented_epilepsy,sysndd
+HGNC:18538,NUSAP1,T2,ndd_with_epilepsy,panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:20693,NXPH1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:26300,ODAPH,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_ge_id
+HGNC:8142,OPA3,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8182,OR1C1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:8270,OR2M4,T2,ndd_no_documented_epilepsy,sfari
 HGNC:19573,OR2T10,T2,ndd_no_documented_epilepsy,sfari
@@ -3152,8 +3171,8 @@ HGNC:8776,PDE1C,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:8788,PDE6D,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:8810,PDK2,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:9279,PDP1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:29088,PDS5A,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:20418,PDS5B,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id
+HGNC:29088,PDS5A,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:20418,PDS5B,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id
 HGNC:16735,PEDS1,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:8845,PER1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:8846,PER2,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
@@ -3182,7 +3201,7 @@ HGNC:9102,PLXNA4,T2,ndd_no_documented_epilepsy,sfari
 HGNC:9103,PLXNB1,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:9106,PLXNC1,T2,systemic_with_seizures,genes4epilepsy;panelapp_au_epilepsy
 HGNC:24768,PNPLA7,T2,ndd_no_documented_epilepsy,sfari
-HGNC:30073,POLA2,T2,ndd_no_documented_epilepsy,sfari
+HGNC:30073,POLA2,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:14121,POLR3K,T2,ndd_no_documented_epilepsy,clingen;panelapp_au_id;sysndd
 HGNC:9204,PON1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:9245,PPFIA1,T2,ndd_no_documented_epilepsy,sfari;sysndd
@@ -3280,11 +3299,11 @@ HGNC:20263,SETDB2,T2,ndd_no_documented_epilepsy,panelapp_ge_id;sfari
 HGNC:30844,SEZ6L2,T2,ndd_no_documented_epilepsy,sfari
 HGNC:10770,SF3B3,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
 HGNC:10808,SGCE,T2,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_ge_id;sysndd
+HGNC:30417,SH2B1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id
 HGNC:24699,SH3RF3,T2,ndd_no_documented_epilepsy,sfari
 HGNC:17435,SLC12A9,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:10916,SLC13A1,T2,ndd_no_documented_epilepsy,g2p_dd
 HGNC:10939,SLC1A1,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;panelapp_ge_id;sfari;sysndd
-HGNC:10947,SLC20A2,T2,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_id
 HGNC:20301,SLC22A15,T2,ndd_no_documented_epilepsy,sfari
 HGNC:16261,SLC22A9,T2,ndd_no_documented_epilepsy,sfari
 HGNC:10976,SLC24A2,T2,ndd_no_documented_epilepsy,sfari
@@ -3312,6 +3331,7 @@ HGNC:20466,SMC6,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:17809,SMG6,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari
 HGNC:16807,SMURF1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:30646,SND1,T2,ndd_no_documented_epilepsy,sfari
+HGNC:33067,SNORD116-1,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:11164,SNRPN,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;sysndd
 HGNC:13741,SNTG2,T2,ndd_no_documented_epilepsy,sfari
 HGNC:14969,SNX5,T2,ndd_no_documented_epilepsy,sfari;sysndd
@@ -3353,6 +3373,7 @@ HGNC:24715,TBC1D8B,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelap
 HGNC:28115,TBCEL,T2,ndd_no_documented_epilepsy,sfari
 HGNC:11585,TBL1X,T2,ndd_no_documented_epilepsy,sfari
 HGNC:11596,TBX19,T2,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy
+HGNC:11515,TBXT,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:11708,TDO2,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:18884,TDP1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
 HGNC:30831,TDRD7,T2,ndd_no_documented_epilepsy,g2p_dd
@@ -3389,6 +3410,7 @@ HGNC:13594,TSPAN17,T2,ndd_no_documented_epilepsy,sfari
 HGNC:11859,TSPAN4,T2,ndd_no_documented_epilepsy,sfari
 HGNC:12382,TSPYL1,T2,ndd_with_epilepsy,genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;sysndd
 HGNC:21586,TTL,T2,ndd_no_documented_epilepsy,panelapp_au_id
+HGNC:18809,TUBA1B,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:12407,TUBA4A,T2,ndd_no_documented_epilepsy,clingen;sysndd
 HGNC:12410,TUBA8,T2,ndd_with_epilepsy,clingen;g2p_dd;genes4epilepsy;orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:18600,TUBGCP5,T2,ndd_no_documented_epilepsy,sfari;sysndd
@@ -3406,21 +3428,21 @@ HGNC:16297,UPB1,T2,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;pan
 HGNC:17854,UPF2,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:12586,UQCRC2,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;panelapp_au_id;sysndd
 HGNC:26444,UROC1,T2,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:12612,USP14,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;sysndd
-HGNC:12613,USP15,T2,ndd_no_documented_epilepsy,sfari;sysndd
+HGNC:12612,USP14,T2,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
+HGNC:12613,USP15,T2,ndd_no_documented_epilepsy,panelapp_au_id;sfari;sysndd
 HGNC:12624,USP25,T2,ndd_with_epilepsy,clingen;g2p_dd;panelapp_au_epilepsy;sysndd
 HGNC:20080,USP45,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:12633,USP9Y,T2,ndd_no_documented_epilepsy,orphadata_genes;sfari
 HGNC:19964,VASH1,T2,ndd_no_documented_epilepsy,sfari
 HGNC:12949,VEZF1,T2,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari;sysndd
 HGNC:12690,VIL1,T2,ndd_no_documented_epilepsy,sfari
+HGNC:28122,VPS25,T2,epilepsy_only_unclassified,panelapp_au_epilepsy
 HGNC:20312,VPS36,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_ge_epilepsy;panelapp_ge_id;sysndd
 HGNC:17032,VSIG4,T2,ndd_no_documented_epilepsy,sfari
 HGNC:28385,VWA3B,T2,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:29323,WDFY4,T2,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:25706,WDR59,T2,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:32672,WDR83,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
-HGNC:24997,WDR91,T2,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:29175,WDTC1,T2,ndd_with_epilepsy,genes4epilepsy;panelapp_au_epilepsy;panelapp_au_id;sysndd
 HGNC:12787,WNT7B,T2,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:12811,XK,T2,ndd_with_epilepsy,orphadata_genes;panelapp_ge_epilepsy;panelapp_ge_id
@@ -3464,7 +3486,7 @@ HGNC:13557,ACE2,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:17066,ACIN1,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:17152,ACOT9,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:26060,ACSM5,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:174,ACVR2B,T3,ndd_no_documented_epilepsy,g2p_dd
+HGNC:174,ACVR2B,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:24104,ACY3,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:206,ADAM28,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:15478,ADAM33,T3,ndd_no_documented_epilepsy,sysndd
@@ -3472,7 +3494,6 @@ HGNC:222,ADAMTS6,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:232,ADCY1,T3,ndd_no_documented_epilepsy,clingen;orphadata_genes;sfari
 HGNC:943,ADGRB1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:945,ADGRB3,T3,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
-HGNC:4516,ADGRG2,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:18992,ADGRG4,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:18582,ADGRL2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:24040,ADIPOR1,T3,ndd_no_documented_epilepsy,sysndd
@@ -3490,7 +3511,6 @@ HGNC:385,AKR1C2,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;pan
 HGNC:3978,ALDH1L1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:26777,ALDH1L2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:7179,ALDH6A1,T3,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
-HGNC:23162,ALG10,T3,ndd_with_epilepsy,clingen;panelapp_au_epilepsy;sysndd
 HGNC:25990,AMBRA1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:26360,AMER2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:465,AMHR2,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
@@ -3539,6 +3559,7 @@ HGNC:29028,ATG2A,T3,ndd_with_epilepsy,panelapp_au_epilepsy;sysndd
 HGNC:589,ATG5,T3,ndd_no_documented_epilepsy,clingen;sysndd
 HGNC:13549,ATP10D,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:24215,ATP13A1,T3,ndd_no_documented_epilepsy,sysndd
+HGNC:25422,ATP13A4,T3,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:804,ATP1B1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:811,ATP2A1,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:29103,ATP2C2,T3,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
@@ -3550,7 +3571,6 @@ HGNC:10549,ATXN10,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;p
 HGNC:24173,ATXN3L,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:10560,ATXN7,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:894,AVP,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id
-HGNC:897,AVPR2,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:23251,AWAT2,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:933,BACE1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:21649,BAIAP2L1,T3,ndd_no_documented_epilepsy,sfari
@@ -3574,7 +3594,6 @@ HGNC:1137,BTN2A2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:1139,BTN3A2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:34455,C16orf90,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:31690,C18orf32,T3,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
-HGNC:1245,C1QC,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:26931,C22orf31,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:26056,C2orf42,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:20834,CABP7,T3,ndd_no_documented_epilepsy,sysndd
@@ -3584,6 +3603,7 @@ HGNC:19341,CAMK1D,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:1471,CAMLG,T3,ndd_with_epilepsy,clingen;panelapp_au_epilepsy;panelapp_ge_epilepsy;sysndd
 HGNC:20040,CAP1,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:1474,CAPG,T3,ndd_no_documented_epilepsy,sysndd
+HGNC:1483,CAPN6,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:1486,CAPN9,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:1487,CAPS,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:16471,CAPS2,T3,ndd_no_documented_epilepsy,sysndd
@@ -3701,7 +3721,6 @@ HGNC:2877,DIAPH2,T3,ndd_no_documented_epilepsy,panelapp_ge_id;sysndd
 HGNC:29284,DIP2B,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:29251,DISP3,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:2897,DLC1,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:2904,DLG5,T3,ndd_no_documented_epilepsy,g2p_dd;sysndd
 HGNC:2907,DLK1,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id
 HGNC:2918,DLX5,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:2926,DMBT1,T3,ndd_no_documented_epilepsy,sysndd
@@ -3781,12 +3800,13 @@ HGNC:3763,FLT1,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:3772,FMO4,T3,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
 HGNC:3774,FMOD,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:20296,FNDC3A,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:35123,FOXI3,T3,ndd_no_documented_epilepsy,clingen;g2p_dd
+HGNC:35123,FOXI3,T3,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes
 HGNC:30469,FOXR2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:25172,FREM3,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:24125,FRMD3,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:4013,FUT2,T3,ndd_with_epilepsy,panelapp_ge_epilepsy;panelapp_ge_id
 HGNC:26219,FUZ,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;sysndd
+HGNC:29551,FYRD1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:4040,FZD2,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:4041,FZD3,T3,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:17515,GAB3,T3,ndd_no_documented_epilepsy,panelapp_ge_id
@@ -3901,6 +3921,7 @@ HGNC:6281,KCNK6,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:18861,KCNV1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:26446,KCTD18,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:20815,KDM3A,T3,ndd_no_documented_epilepsy,sfari
+HGNC:29145,KHDC4,T3,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:14566,KIF13A,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:17273,KIF15,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:15869,KIF16B,T3,ndd_no_documented_epilepsy,panelapp_au_id;sysndd
@@ -4067,7 +4088,7 @@ HGNC:18658,NUP205,T3,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:29929,NUP37,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:8071,NXF1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:8074,NXF4,T3,ndd_no_documented_epilepsy,panelapp_ge_id
-HGNC:8075,NXF5,T3,ndd_no_documented_epilepsy,panelapp_ge_id;sysndd
+HGNC:8075,NXF5,T3,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id;sysndd
 HGNC:15719,OBSCN,T3,ndd_no_documented_epilepsy,clingen;orphadata_genes;sysndd
 HGNC:34396,OCM2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:29225,ODF2L,T3,ndd_no_documented_epilepsy,panelapp_ge_id
@@ -4187,7 +4208,6 @@ HGNC:9842,RALGDS,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sysndd
 HGNC:13727,RANBP9,T3,ndd_no_documented_epilepsy,sfari
 HGNC:9855,RAP1A,T3,ndd_no_documented_epilepsy,sfari;sysndd
 HGNC:9864,RARA,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
-HGNC:9871,RASA1,T3,ndd_no_documented_epilepsy,clingen;g2p_dd;orphadata_genes;panelapp_au_id;panelapp_ge_id
 HGNC:9874,RASAL2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:26129,RASAL3,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:9898,RBM12,T3,ndd_no_documented_epilepsy,sysndd
@@ -4201,6 +4221,7 @@ HGNC:25786,REEP1,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:17975,REEP2,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:9959,RENBP,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:9968,REV3L,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
+HGNC:9970,RFC2,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:37253,RFX8,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:30281,RGL1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:30308,RGMA,T3,ndd_no_documented_epilepsy,sysndd
@@ -4238,7 +4259,6 @@ HGNC:10594,SCN7A,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:30377,SCRIB,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id
 HGNC:30425,SCUBE2,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:19308,SDK2,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:29006,SEC16A,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:10701,SEC23A,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:17018,SEC23IP,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:10705,SEC24C,T3,ndd_with_epilepsy,orphadata_genes;panelapp_au_epilepsy;panelapp_au_id;sysndd
@@ -4246,10 +4266,9 @@ HGNC:17927,SENP1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:20944,SENP6,T3,ndd_no_documented_epilepsy,sfari
 HGNC:14349,SEPTIN10,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:15848,SEPTIN6,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:10769,SF3B2,T3,ndd_no_documented_epilepsy,sysndd
+HGNC:10769,SF3B2,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:25412,SGIP1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:29799,SGMS1,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:10825,SH3BP2,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes
 HGNC:17650,SH3RF1,T3,ndd_no_documented_epilepsy,sfari
 HGNC:34491,SHISA6,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:630,SHROOM2,T3,ndd_no_documented_epilepsy,panelapp_ge_id
@@ -4286,7 +4305,6 @@ HGNC:16258,SMYD5,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:15484,SNAPC5,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:11139,SNCAIP,T3,ndd_no_documented_epilepsy,sfari
 HGNC:32621,SNORA31,T3,epilepsy_only_unclassified,clingen
-HGNC:33067,SNORD116-1,T3,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:11151,SNRPA,T3,ndd_no_documented_epilepsy,panelapp_au_id
 HGNC:13740,SNTG1,T3,ndd_no_documented_epilepsy,panelapp_ge_id;sysndd
 HGNC:11174,SNX3,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sysndd
@@ -4349,7 +4367,6 @@ HGNC:21587,TAFA1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:11562,TANK,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:17791,TBC1D8,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:11588,TBP,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id;sysndd
-HGNC:29551,TBRG1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:11605,TBX6,T3,ndd_no_documented_epilepsy,orphadata_genes;sysndd
 HGNC:28247,TCEAL3,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:21254,TCP10L2,T3,ndd_no_documented_epilepsy,panelapp_ge_id
@@ -4454,7 +4471,7 @@ HGNC:11486,VAMP7,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:15512,VANGL1,T3,ndd_no_documented_epilepsy,g2p_dd;orphadata_genes;panelapp_au_id
 HGNC:12660,VAX1,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:25918,VCF1,T3,ndd_no_documented_epilepsy,sysndd
-HGNC:12693,VIP,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id
+HGNC:12693,VIP,T3,ndd_no_documented_epilepsy,panelapp_ge_id
 HGNC:12711,VPS26A,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:3044,VPS26C,T3,ndd_no_documented_epilepsy,panelapp_au_id;panelapp_ge_id
 HGNC:14579,VPS45,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_au_id
@@ -4494,7 +4511,6 @@ HGNC:6775,ZFYVE9,T3,ndd_no_documented_epilepsy,sfari
 HGNC:13029,ZMYM5,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:13050,ZMYM6,T3,ndd_no_documented_epilepsy,g2p_dd;panelapp_ge_id;sysndd
 HGNC:21192,ZMYND12,T3,ndd_no_documented_epilepsy,panelapp_ge_id
-HGNC:20997,ZMYND15,T3,ndd_no_documented_epilepsy,orphadata_genes;panelapp_ge_id
 HGNC:12887,ZNF107,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:12942,ZNF157,T3,ndd_no_documented_epilepsy,sysndd
 HGNC:12976,ZNF185,T3,ndd_no_documented_epilepsy,panelapp_au_id
